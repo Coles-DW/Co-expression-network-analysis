@@ -1,0 +1,1 @@
+The scripts provided here can be used to filter gene expression count data, normalize the data, and generate Spearman correlations for use in Cytoscape or other network visualization tools. The algorithms were developed for R and Linux-based environments.
